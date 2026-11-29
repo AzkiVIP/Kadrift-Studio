@@ -40,7 +40,7 @@ Jika ada konflik, jangan menghapus requirement berdasarkan asumsi. Ikuti keputus
 | Title, text, subtitle, motion | 17 | [TITLES_AND_MOTION.md](docs/features/TITLES_AND_MOTION.md) |
 | Universal Preset Library lintas fitur | 18.3 | [PRESETS.md](docs/features/PRESETS.md) |
 | Plugin Manager, Creator, SDK, compatibility | 21 | [PLUGIN_SYSTEM.md](docs/features/PLUGIN_SYSTEM.md) |
-| Render/export, performance, stability, project storage, CI/release/updater | 20, 22–23, 26–27 | [RENDER_AND_PERFORMANCE.md](docs/features/RENDER_AND_PERFORMANCE.md) |
+| Render/export, stability, project storage, CI/release/updater | 20, 23, 26–27 | [RENDER_AND_PERFORMANCE.md](docs/features/RENDER_AND_PERFORMANCE.md) |\n| Performance engineering: playback, effects pipeline, cache, memory/GPU, benchmark | 22 | [PERFORMANCE.md](docs/features/PERFORMANCE.md) |
 | Acceptance criteria dan strategi pengujian | 29 | [ACCEPTANCE_AND_TESTING.md](docs/quality/ACCEPTANCE_AND_TESTING.md) |
 
 Nomor bagian asli sengaja dipertahankan di setiap dokumen agar ID requirement, riwayat diskusi, dan referensi lama tetap dapat dilacak. Istilah global—termasuk Workspace Tab, Workspace, Editor Area, Editor, dan Panel—tetap didefinisikan di Bagian 2 dokumen ini.
