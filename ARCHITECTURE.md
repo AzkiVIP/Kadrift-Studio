@@ -586,5 +586,5 @@ Dokumen ini menjelaskan rancangan teknis; requirement dan perilaku yang terlihat
 | Text/title/motion | `docs/features/TITLES_AND_MOTION.md` |
 | Preset serialization, dependency, compatibility | `docs/features/PRESETS.md` |
 | Plugin runtime dan SDK | `docs/features/PLUGIN_SYSTEM.md` |
-| Render/export, performance, storage, CI, release, updater | `docs/features/RENDER_AND_PERFORMANCE.md` |
+| Render/export, storage, CI, release, updater | `docs/features/RENDER_AND_PERFORMANCE.md` |\n| Playback, effects performance, cache, memory/GPU, benchmark | `docs/features/PERFORMANCE.md` |
 | Acceptance criteria dan bukti pengujian | `docs/quality/ACCEPTANCE_AND_TESTING.md` |
