@@ -15,7 +15,7 @@ Repository masih berada pada tahap persiapan dan validasi fondasi. Spesifikasi a
 
 ## Spesifikasi fitur
 
-Seluruh detail requirement berada di `docs/features/`, dikelompokkan berdasarkan domain. Mulai dari [indeks Master Spec](VIDEO_EDITOR_MASTER_SPEC.md#02-indeks-dokumen-domain), lalu baca hanya file yang relevan dengan task.
+Seluruh detail requirement berada di `docs/features/`, dikelompokkan berdasarkan domain. Mulai dari [indeks Master Spec](VIDEO_EDITOR_MASTER_SPEC.md#02-indeks-dokumen-domain), lalu baca hanya file yang relevan dengan task. Untuk playback, effect pipeline, cache, dan optimasi resource, gunakan [PERFORMANCE.md](docs/features/PERFORMANCE.md).
 
 Acceptance criteria, workflow prototype, dan strategi testing berada di `docs/quality/ACCEPTANCE_AND_TESTING.md`.
 
