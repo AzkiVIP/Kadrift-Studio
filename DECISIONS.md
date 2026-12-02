@@ -12,7 +12,7 @@ Keputusan produk yang sudah disetujui dan keputusan teknis yang masih terbuka. J
 | D-004 | Mobile merupakan roadmap masa depan. | Jangan implementasikan mobile sekarang. |
 | D-005 | Tidak ada fitur AI internal. | Efek, subtitle, mask, audio, dan grading memakai pemrosesan manual/konvensional. |
 | D-006 | Workflow UI divalidasi sebelum engine besar. | Hindari mengunci arsitektur tanpa uji. |
-| D-007 | Workspace Tabs berada di bar paling atas seperti Blender. | Edit, Effects, Color, Audio, Titles & Motion, Export dan custom workspace. |
+| D-007 | Workspace Tabs berada di bar paling atas seperti Blender. | Edit, Effects, Color, Audio, Titles & Motion, Export dan custom workspace. Penempatan visual diatur di `docs/ui-ux/UI_UX_GUIDELINES.md`. |
 | D-008 | Setiap workspace menyimpan layout sendiri. | Reset satu workspace tidak mengubah workspace lain. |
 | D-009 | Editor areas modular. | Resize, split, move, swap, tabbed, maximize, float, redock. |
 | D-010 | Shift + Hover/Focus adalah contextual help utama. | Shift + Click bukan mekanisme utama. |
@@ -37,7 +37,7 @@ Keputusan produk yang sudah disetujui dan keputusan teknis yang masih terbuka. J
 | D-027 | Distribusi Windows direncanakan melalui ZIP dan installer EXE. | Build melalui GitHub Actions. |
 | D-028 | Updater membaca rilis/tag GitHub. | Perlu verifikasi integritas/keaslian, persetujuan, rollback. |
 | D-029 | Nama produk belum final. | Perlu pemeriksaan nama sebelum branding/rilis. |
-| D-030 | Setiap Editor Area memiliki Editor Type Switcher ala Blender. | Switcher pada header mengganti jenis editor di area yang sama; berbeda dari Workspace Tabs dan tabbed-editor action. |
+| D-030 | Setiap Editor Area memiliki Editor Type Switcher ala Blender. | Switcher mengganti jenis editor di area yang sama; berbeda dari Workspace Tabs dan Tabbed Editors. Penempatan visual diatur di `docs/ui-ux/UI_UX_GUIDELINES.md`. |
 
 ## Keputusan Teknis yang Belum Final dan Agenda Validasi
 
