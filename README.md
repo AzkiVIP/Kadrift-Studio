@@ -7,7 +7,12 @@ Repository masih berada pada tahap persiapan dan validasi fondasi. Spesifikasi a
 ## Dokumen utama
 
 - [AGENTS.md](AGENTS.md) — alur kerja dan aturan AI coding agent.
-- [VIDEO_EDITOR_MASTER_SPEC.md](VIDEO_EDITOR_MASTER_SPEC.md) — visi, batas produk, istilah global, aturan UI/UX, roadmap, dan indeks ke seluruh spesifikasi fitur.
+- [VIDEO_EDITOR_MASTER_SPEC.md](VIDEO_EDITOR_MASTER_SPEC.md) — daftar fitur dan tautan ke spesifikasi domain.
+- [PRODUCT_OVERVIEW.md](PRODUCT_OVERVIEW.md) — visi, sasaran pengguna, platform, dan batas produk.
+- [GLOSSARY.md](GLOSSARY.md) — istilah global.
+- [ROADMAP.md](ROADMAP.md) — tahapan pengembangan.
+- [docs/ui-ux/UI_UX_GUIDELINES.md](docs/ui-ux/UI_UX_GUIDELINES.md) — prinsip UI/UX, hierarki navigasi, dan baseline layout.
+- [docs/quality/DOCUMENTATION_STANDARDS.md](docs/quality/DOCUMENTATION_STANDARDS.md) — standar dokumentasi dan Shift Help.
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) — milestone, status fitur, blocker, dan task aktif.
 - [ARCHITECTURE.md](ARCHITECTURE.md) — rancangan teknis, modul, plugin, dan release.
 - [DECISIONS.md](DECISIONS.md) — keputusan produk serta pertanyaan teknis yang belum final.
@@ -15,7 +20,7 @@ Repository masih berada pada tahap persiapan dan validasi fondasi. Spesifikasi a
 
 ## Spesifikasi fitur
 
-Seluruh detail requirement berada di `docs/features/`, dikelompokkan berdasarkan domain. Mulai dari [indeks Master Spec](VIDEO_EDITOR_MASTER_SPEC.md#02-indeks-dokumen-domain), lalu baca hanya file yang relevan dengan task. Untuk playback, effect pipeline, cache, dan optimasi resource, gunakan [PERFORMANCE.md](docs/features/PERFORMANCE.md).
+Seluruh requirement detail berada di `docs/features/`, dikelompokkan berdasarkan domain. Gunakan [Master Feature List](VIDEO_EDITOR_MASTER_SPEC.md) untuk menemukan file yang relevan. Render/export, performance, project workflow/storage, dan build/release masing-masing memiliki dokumen terpisah.
 
 Acceptance criteria, workflow prototype, dan strategi testing berada di `docs/quality/ACCEPTANCE_AND_TESTING.md`.
 
