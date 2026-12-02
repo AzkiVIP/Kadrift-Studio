@@ -34,3 +34,13 @@
 - Menjadikan Master Spec sebagai dokumen visi, aturan global, istilah, roadmap, dan indeks spesifikasi domain.
 - Memperbarui AGENTS, README, Project Status, dan Architecture agar alur baca serta tautan lintas dokumen konsisten.
 - Tidak mengubah status implementasi fitur; pemisahan ini hanya restrukturisasi dokumentasi.
+
+
+## 2026-11-29 — Spesifikasi Performance Engineering
+
+- Memisahkan Bagian 22 dan requirement `PERF-01` sampai `PERF-23` ke `docs/features/PERFORMANCE.md`, tanpa mengubah ID yang sudah ada.
+- Memperluas spesifikasi dengan playback scheduler, prefetch terbatas, pembatalan pekerjaan usang, identity effect bypass, native transform, operation fusion, dependency-aware cache, preview zones, dan benchmark.
+- Menambahkan requirement `PERF-24` sampai `PERF-35` untuk kebutuhan performa yang belum terdefinisi sebelumnya.
+- Menambahkan referensi workflow/performance dari DaVinci Resolve, Adobe Premiere Pro, Kdenlive, dan source Concat.
+- Memperbarui indeks Master Spec, README, Architecture, dan dokumen render agar tidak menduplikasi spesifikasi performa.
+- Tidak mengubah source code atau mengklaim fitur performa telah diimplementasikan.

@@ -35,62 +35,9 @@
 
 ---
 
-## 22. Performa dan Pengelolaan Sumber Daya
+## 22. Performa
 
-Target utama: pengalaman editing dasar yang responsif pada perangkat kelas menengah/rendah, termasuk konfigurasi sekitar 8 GB RAM dan integrated GPU. Ini target optimasi, bukan jaminan semua codec/effect/proyek berjalan real-time.
-
-| ID | Fitur | Persyaratan |
-|---|---|---|
-| PERF-01 | Smart Proxy | Proxy untuk footage berat. |
-| PERF-02 | Proxy Quality | Pilihan resolusi/codec proxy. |
-| PERF-03 | Dynamic Preview Resolution | Full/Half/Quarter/Auto. |
-| PERF-04 | Smart Render Cache | Cache hasil pemrosesan. |
-| PERF-05 | Disk Cache | Cache di disk/SSD. |
-| PERF-06 | Memory Cache | Cache RAM dengan batas terkontrol. |
-| PERF-07 | Cache Invalidation | Hanya membangun ulang bagian yang berubah. |
-| PERF-08 | GPU Acceleration | Jalankan efek GPU-friendly pada GPU. |
-| PERF-09 | Hardware Decoding | Gunakan hardware decoder bila didukung. |
-| PERF-10 | Hardware Encoding | Gunakan hardware encoder bila didukung. |
-| PERF-11 | CPU Fallback | Jalur CPU jika hardware tidak cocok. |
-| PERF-12 | Background Tasks | Thumbnail, waveform, proxy, dan tugas sekunder di background. |
-| PERF-13 | Task Priority | Playback/interaksi mendapat prioritas yang sesuai. |
-| PERF-14 | Performance Monitor | CPU, RAM, GPU, cache, decoder, dropped frames bila tersedia. |
-| PERF-15 | Cache Manager | Melihat/membersihkan cache. |
-| PERF-16 | Memory Budget | Mengontrol penggunaan RAM. |
-| PERF-17 | GPU Memory Awareness | Mengingat iGPU memakai shared system memory. |
-| PERF-18 | Zero-copy Pipeline | Mengurangi copy GPU↔RAM yang tidak perlu jika jalur hardware mendukung. |
-| PERF-19 | Timeline Virtualization | UI timeline tidak merender seluruh item di luar viewport secara sia-sia. |
-| PERF-20 | Background Thumbnail Generation | Thumbnail dibuat tanpa UI freeze. |
-| PERF-21 | Adaptive Processing | Kualitas preview menyesuaikan performa. |
-| PERF-22 | Cache Cleanup Policy | Cache lama dapat dihapus sesuai kebijakan pengguna. |
-| PERF-23 | Long-session Stability | Uji memory leak dan resource accumulation pada sesi panjang. |
-
-#### 22.1 Aturan Performa
-
-- Jangan berasumsi Rust otomatis membuat playback lancar.
-- Jangan mengasumsikan semua efek dapat berjalan real-time pada 8 GB RAM/iGPU.
-- Jangan memindahkan setiap frame GPU→RAM→GPU tanpa alasan.
-- Shared memory iGPU tetap dihitung sebagai bagian penggunaan memori sistem.
-- Proxy dan cache tidak boleh mengubah kualitas export final.
-- Playback boleh menurunkan kualitas preview; export tetap memakai source dan setting final.
-- UI harus tetap responsif saat proxy, waveform, thumbnail, atau export berjalan.
-
-#### 22.2 Skenario Benchmark
-
-| Scenario | Tujuan |
-|---|---|
-| 1080p H.264 30 FPS, 1 track, tanpa effect | Baseline playback |
-| 1080p beberapa track, efek dasar | Uji compositing/cache |
-| 4K source menggunakan proxy | Uji proxy workflow |
-| Edit parameter efek saat playback | Uji interactive responsiveness |
-| Keyframe dan mask animation | Uji update parameter real-time |
-| Warp/mesh deformation | Uji efek geometry |
-| Export sambil tetap menggunakan UI | Uji background renderer |
-| Project panjang dan banyak media | Uji RAM/cache stability |
-
-Catat spesifikasi CPU/iGPU, driver, codec, resolusi, FPS, jumlah track, jenis effect, preview quality, RAM, dropped frames, dan durasi export. Jangan hanya menyebut “smooth” tanpa data.
-
----
+Spesifikasi performa dipisahkan ke [PERFORMANCE.md](PERFORMANCE.md). Requirement `PERF-01` sampai `PERF-35`, rancangan playback/effects/cache, serta benchmark berada di dokumen tersebut.
 
 ---
 
